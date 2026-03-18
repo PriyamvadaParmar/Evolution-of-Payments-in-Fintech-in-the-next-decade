@@ -24,10 +24,13 @@ Digital Identity Wallets: New EU and global standards are introducing digital ID
 Agentic Commerce: AI agents are now being programmed to handle transactions autonomously for users, using delegated authority to search for the best prices and execute payments on decentralized rails. 
 
 My idea: I believe in the future the concept of Foriegn exchange while travel or to make cross currency payments will be seemless.
-Evaluation of Your Idea
+Evaluation of  Idea
+
 **Strengths**:
 Efficiency: Cutting out intermediaries like correspondent banks reduces settlement times from days to seconds.
 Financial Inclusion: Your model allows the "unbanked" to access global markets with only a smartphone and internet connection.
+
+
 **Critical Challenges**:
 Regulatory Scrutiny: Governments are aggressively regulating digital assets (e.g., the EU’s MiCA and US GENIUS Act) to prevent money laundering and ensure capital controls.
 The "Incumbent" Problem: Traditional systems like India's UPI or Brazil's PIX already provide instant, free, and highly accessible digital payments, setting a very high bar for any new "Bitcoin-like" competitor
